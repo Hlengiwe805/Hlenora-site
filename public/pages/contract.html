@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contract Request | HLÉNORA</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">HLÉNORA</div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="/contact" class="nav-btn">Contact</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="page-hero">
+      <span class="eyebrow">Contract request</span>
+      <h1>Tell us about your project.</h1>
+      <p>Share the details of your request and leave any comments or special notes for the team.</p>
+    </div>
+
+    <div class="card">
+      <form id="contractForm">
+        <label>Client Name</label>
+        <input type="text" name="clientName" required />
+
+        <label>Brand Name</label>
+        <input type="text" name="brandName" />
+
+        <label>Email</label>
+        <input type="email" name="email" required />
+
+        <label>Service Required</label>
+        <select name="service">
+          <option>Poster Design</option>
+          <option>Video Design</option>
+          <option>Business Card Design</option>
+          <option>Branding Package</option>
+          <option>Document Edit</option>
+          <option>Décor Styling</option>
+          <option>Custom Project</option>
+        </select>
+
+        <label>Project Details</label>
+        <textarea name="projectDetails" required></textarea>
+
+        <label>Comments / Special Notes</label>
+        <textarea name="comments"></textarea>
+
+        <button type="submit" class="btn btn-primary">Submit contract request</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> HLÉNORA</div>
+      <div>Creative design • décor styling • premium branding</div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

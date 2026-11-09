@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | HLÉNORA</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">HLÉNORA</div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="/contact" class="nav-btn">Book Now</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="page-hero">
+      <span class="eyebrow">About HLÉNORA</span>
+      <h1>Creative identity with a warm luxury touch.</h1>
+      <p>
+        HLÉNORA is a creative studio focused on elegant visual design, premium branding, and décor styling that brings beauty and clarity to every space and every brand.
+      </p>
+    </div>
+
+    <div class="split">
+      <div class="panel">
+        <h3>Our vision</h3>
+        <p style="color: var(--muted);">
+          We believe that strong visuals should feel intentional, luxurious, and memorable. Every project is designed to help people connect emotionally with a brand, a moment, or a space.
+        </p>
+      </div>
+
+      <div class="panel">
+        <h3>What we create</h3>
+        <p style="color: var(--muted);">
+          From posters and branding packages to decor styling and visual concepts, HLÉNORA blends creativity and polish for businesses and personal experiences that deserve to stand out.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> HLÉNORA</div>
+      <div>Creative design • décor styling • luxury branding</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

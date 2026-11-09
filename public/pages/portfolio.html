@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | HLÉNORA</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">HLÉNORA</div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="/contact" class="nav-btn">Book Now</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="page-hero">
+      <span class="eyebrow">Portfolio</span>
+      <h1>Selected work in design and décor.</h1>
+      <p>Creative direction that balances elegance, modernity, and clear visual storytelling.</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <div style="height: 220px; background: linear-gradient(135deg, #f5d7be, #d9b89d); border-radius: 16px; margin-bottom: 16px;"></div>
+        <h3>Elegant Event Poster</h3>
+        <p>Poster design / event branding</p>
+      </article>
+
+      <article class="card">
+        <div style="height: 220px; background: linear-gradient(135deg, #dfe9ff, #c5d0ff); border-radius: 16px; margin-bottom: 16px;"></div>
+        <h3>Brand Identity Set</h3>
+        <p>Business cards / branding package</p>
+      </article>
+
+      <article class="card">
+        <div style="height: 220px; background: linear-gradient(135deg, #f1d9c5, #d9b69a); border-radius: 16px; margin-bottom: 16px;"></div>
+        <h3>Luxury Décor Styling</h3>
+        <p>Décor concept / event styling</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> HLÉNORA</div>
+      <div>Creative design • décor styling • premium branding</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

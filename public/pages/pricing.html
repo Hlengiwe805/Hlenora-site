@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing | HLÉNORA</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">HLÉNORA</div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="/contract" class="nav-btn">Contract</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="page-hero">
+      <span class="eyebrow">Pricing</span>
+      <h1>Clear pricing for creative work.</h1>
+      <p>Simple packages for stylish design and elegant décor support, with custom quotes available for larger projects.</p>
+    </div>
+
+    <div class="price-grid">
+      <article class="price-card">
+        <h3>Poster Design</h3>
+        <div class="price">R100</div>
+        <ul>
+          <li>Custom poster concept</li>
+          <li>Visual polish</li>
+          <li>Digital-ready output</li>
+        </ul>
+        <a href="/contact" class="btn btn-secondary">Order</a>
+      </article>
+
+      <article class="price-card featured">
+        <div class="price-badge">Popular</div>
+        <h3>Branding Package</h3>
+        <div class="price">R500</div>
+        <ul>
+          <li>1 custom logo design</li>
+          <li>1 business card design</li>
+          <li>3 social media templates</li>
+          <li>2 final digital designs</li>
+        </ul>
+        <a href="/contract" class="btn btn-primary">Book package</a>
+      </article>
+
+      <article class="price-card">
+        <h3>Document Edit</h3>
+        <div class="price">R50</div>
+        <ul>
+          <li>Formatting and layout</li>
+          <li>Clean presentation</li>
+          <li>Simple professional polish</li>
+        </ul>
+        <a href="/contact" class="btn btn-secondary">Request edit</a>
+      </article>
+    </div>
+
+    <div style="margin-top: 30px; color: var(--muted);">
+      <p><strong>Revision rounds:</strong> R50 each</p>
+      <p><strong>Décor:</strong> custom quote based on scope and event type</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> HLÉNORA</div>
+      <div>Creative design • décor styling • premium branding</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | HLÉNORA</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">HLÉNORA</div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="/contract" class="nav-btn">Contract</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="page-hero">
+      <span class="eyebrow">Contact</span>
+      <h1>Let’s create something beautiful.</h1>
+      <p>Share your idea, service need, or event plans and we’ll help you shape the right creative direction.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="card">
+        <h3>Get in touch</h3>
+        <p style="color: var(--muted); margin-bottom: 16px;">
+          For design enquiries, branding, décor styling, or custom project requests.
+        </p>
+
+        <p><strong>Email:</strong> hello@hlenora.com</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/27820000000" target="_blank">Message us</a></p>
+      </div>
+
+      <div class="card">
+        <form id="contactForm">
+          <label>Name</label>
+          <input type="text" name="name" required />
+
+          <label>Email</label>
+          <input type="email" name="email" required />
+
+          <label>Service</label>
+          <select name="service">
+            <option>Poster Design</option>
+            <option>Video Design</option>
+            <option>Business Card Design</option>
+            <option>Branding Package</option>
+            <option>Document Edit</option>
+            <option>Décor Styling</option>
+            <option>Custom Quote</option>
+          </select>
+
+          <label>Message</label>
+          <textarea name="message" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send enquiry</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> HLÉNORA</div>
+      <div>Creative design • décor styling • visual storytelling</div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
