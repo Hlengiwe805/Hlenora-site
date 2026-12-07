@@ -1,10 +1,13 @@
 const express = require('express');
 const path = require('path');
-
+const contactRouter = require('./routes/contact');
+const contractRouter = require('./routes/contract');
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = 3000;
 
 app.use(express.json());
+app.use('/api', contactRouter);
+app.use('/api', contractRouter);
 app.use(express.static(path.join(__dirname, 'public')));
 
 const pages = [

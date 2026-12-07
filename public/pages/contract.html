@@ -8,56 +8,125 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="container nav">
-      <div class="brand">HLÉNORA</div>
-      <nav class="nav-links">
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/services">Services</a>
-        <a href="/pricing">Pricing</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/contact">Contact</a>
-      </nav>
-      <a href="/contact" class="nav-btn">Contact</a>
-    </div>
-  </header>
+  <div class="container nav">
+    <a class="brand" href="/">HLÉNORA</a>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="siteNav"
+    >
+      <span aria-hidden="true">⋮</span>
+    </button>
+
+    <nav class="nav-links" id="siteNav" aria-label="Main navigation" hidden>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/services">Services</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/portfolio">Portfolio</a>
+      <a href="/contact">Contact</a>
+      <a href="/contract" class="nav-btn">Book Now</a>
+    </nav>
+  </div>
+</header>
 
   <main class="container section">
     <div class="page-hero">
       <span class="eyebrow">Contract request</span>
       <h1>Tell us about your project.</h1>
-      <p>Share the details of your request and leave any comments or special notes for the team.</p>
+      <p>
+        Share your décor ideas, preferred colours, inspiration photo, and requested booking date.
+        HLÉNORA will confirm colour and date availability with you.
+      </p>
     </div>
 
     <div class="card">
       <form id="contractForm">
-        <label>Client Name</label>
-        <input type="text" name="clientName" required />
+        <label for="clientName">Client Name</label>
+        <input id="clientName" type="text" name="name" autocomplete="name" required />
 
-        <label>Brand Name</label>
-        <input type="text" name="brandName" />
+        <label for="brandName">Brand or Event Name</label>
+        <input id="brandName" type="text" name="brandName" />
 
-        <label>Email</label>
-        <input type="email" name="email" required />
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" autocomplete="email" required />
 
-        <label>Service Required</label>
-        <select name="service">
-          <option>Poster Design</option>
-          <option>Video Design</option>
-          <option>Business Card Design</option>
-          <option>Branding Package</option>
-          <option>Document Edit</option>
-          <option>Décor Styling</option>
-          <option>Custom Project</option>
+        <label for="service">Service Required</label>
+        <select id="service" name="service" required>
+          <option value="Poster Design">Poster Design</option>
+          <option value="Video Design">Video Design</option>
+          <option value="Business Card Design">Business Card Design</option>
+          <option value="Branding Package">Branding Package</option>
+          <option value="Document Edit">Document Edit</option>
+          <option value="Décor Styling">Décor Styling</option>
+          <option value="Custom Project">Custom Project</option>
         </select>
 
-        <label>Project Details</label>
-        <textarea name="projectDetails" required></textarea>
+        <label for="eventType">Event or Occasion</label>
+        <input
+          id="eventType"
+          type="text"
+          name="eventType"
+          placeholder="For example, birthday, wedding, or launch"
+        />
 
-        <label>Comments / Special Notes</label>
-        <textarea name="comments"></textarea>
+        <label for="venue">Venue or Location</label>
+        <input
+          id="venue"
+          type="text"
+          name="venue"
+          placeholder="Add the venue or area, if known"
+        />
 
-        <button type="submit" class="btn btn-primary">Submit contract request</button>
+        <label for="decorStyle">What kind of décor are you imagining?</label>
+        <textarea
+          id="decorStyle"
+          name="decorStyle"
+          placeholder="Describe the style, items, mood, or setup you have in mind."
+        ></textarea>
+
+        <label for="preferredColors">Preferred colours</label>
+        <input
+          id="preferredColors"
+          type="text"
+          name="preferredColors"
+          placeholder="For example, sage green, cream, and gold"
+        />
+
+        <label for="sampleColor">Choose a colour to show us</label>
+        <input id="sampleColor" type="color" name="sampleColor" value="#a77c62" />
+
+        <label for="inspirationPhoto">Upload an inspiration photo (optional)</label>
+        <input
+          id="inspirationPhoto"
+          type="file"
+          name="inspirationPhoto"
+          accept="image/png,image/jpeg,image/webp"
+        />
+
+        <label for="bookingDate">Preferred booking date</label>
+        <input id="bookingDate" type="date" name="bookingDate" />
+
+        <label for="bookingTime">Preferred booking time</label>
+        <input id="bookingTime" type="time" name="bookingTime" />
+
+        <label for="projectDetails">Project Details</label>
+        <textarea
+          id="projectDetails"
+          name="message"
+          placeholder="Tell us anything else we should know."
+          required
+        ></textarea>
+
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" name="comments"></textarea>
+
+        <button type="submit" class="btn btn-primary">Request availability</button>
+        <p>Submitting this form is a request only. We’ll confirm availability with you.</p>
       </form>
     </div>
   </main>
@@ -72,6 +141,15 @@
   <script src="/js/main.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    const bookingDate = document.getElementById('bookingDate');
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+      .toISOString()
+      .split('T')[0];
+
+    bookingDate.min = localToday;
   </script>
+  <script src="/js/navigation.js"></script>
 </body>
 </html>

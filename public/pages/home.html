@@ -9,25 +9,37 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="container nav">
-      <div class="brand">HLÉNORA</div>
-      <nav class="nav-links">
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/services">Services</a>
-        <a href="/pricing">Pricing</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/contact">Contact</a>
-      </nav>
-      <a href="/contact" class="nav-btn">Book Now</a>
-    </div>
-  </header>
+  <div class="container nav">
+    <a class="brand" href="/">HLÉNORA</a>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="siteNav"
+    >
+      <span aria-hidden="true">⋮</span>
+    </button>
+
+    <nav class="nav-links" id="siteNav" aria-label="Main navigation" hidden>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/services">Services</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/portfolio">Portfolio</a>
+      <a href="/contact">Contact</a>
+      <a href="/contract" class="nav-btn">Book Now</a>
+    </nav>
+  </div>
+</header>
 
   <main>
     <section class="container section">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow">Creative design & décor</span>
+          <span class="eyebrow">Creative design &amp; décor</span>
           <h1 style="margin-top: 18px;">Beautiful work, made to stand out.</h1>
           <p>
             HLÉNORA brings premium visual creativity to your brand, your events, and your business with elegant design, custom décor, and polished creative direction.
@@ -166,9 +178,47 @@
     </div>
   </footer>
 
+  <button
+    type="button"
+    id="chatbotToggle"
+    class="chatbot-toggle"
+    aria-expanded="false"
+    aria-controls="chatbotPanel"
+  >
+    Chat
+  </button>
+
+  <section
+    id="chatbotPanel"
+    class="chatbot-panel"
+    aria-label="HLÉNORA chatbot"
+    hidden
+  >
+    <div class="chatbot-header">HLÉNORA Assistant</div>
+
+    <div id="chatbotMessages" class="chatbot-messages" aria-live="polite">
+      <div class="chatbot-message">
+        Hello! How can I help you with HLÉNORA design, décor, or pricing enquiries?
+      </div>
+    </div>
+
+    <form id="chatbotForm" class="chatbot-form">
+      <input
+        id="chatbotInput"
+        type="text"
+        placeholder="Type your question..."
+        autocomplete="off"
+        aria-label="Chat message"
+      />
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
   <script src="/js/main.js"></script>
+  <script src="/js/chatbot.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+  <script src="/js/navigation.js"></script>
 </body>
 </html>
