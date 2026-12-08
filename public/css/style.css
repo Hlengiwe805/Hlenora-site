@@ -1428,3 +1428,78 @@ body {
     height: 100% !important;
   }
 }
+/* =================================
+   HLÉNORA WELCOME SCREEN
+================================= */
+
+.welcome-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f5f0;
+    opacity: 1;
+    visibility: visible;
+    animation: welcomeExit 0.7s ease 1.3s forwards;
+}
+
+.welcome-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-logo {
+        width: min(85vw, 850px);
+    height: auto;
+    object-fit: contain;
+    opacity: 0;
+    animation:
+        logoRise 1s ease forwards,
+        logoFlash 0.8s ease 0.8s;
+}
+
+@keyframes logoRise {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes logoFlash {
+    0%, 100% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.4);
+    }
+}
+
+@keyframes welcomeExit {
+    to {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+}
+
+/* HLÉNORA logo - independent of navigation */
+.page-logo {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  z-index: 900;
+}
+
+.page-logo img {
+  display: block;
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+}
